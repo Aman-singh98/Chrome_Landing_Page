@@ -1,0 +1,41 @@
+.blog-list-wraper .card .row{
+    transition:$transition;
+    .overlay-wrap .overlay-content{
+        transition:$transition;
+        .read-more-link{
+            font-size:20px;
+            right:0;
+            bottom:0;
+            transition:$transition;
+        }
+    }
+    &:hover .overlay-content .read-more-link{
+        right:44%;
+        bottom:42%;
+    }  
+}
+.pagination-wrap .pagination{
+    width: 19rem;
+    .page-link{
+        color:$black;
+        &:hover{
+            color:$yellow;
+            &:after{
+                width:90%;
+            }     
+        }
+        &:after{
+            content:"";
+            position:absolute;
+            left:0;
+            bottom:4px;
+            border-bottom: 2px solid $yellow;
+            width:0;
+            transition: width 0.3s ease-in-out;
+        }
+    }
+}  
+.search-box .icon{
+    top:-1px;
+    right:0;
+}

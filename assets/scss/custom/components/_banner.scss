@@ -1,0 +1,12 @@
+.page-title-wrap{
+    background-image:url("/home/pc8/Documents/aman/work/Scss with b5/assets/images/banner-v1.jpg");
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding: 170px 0px 50px 0px; 
+}
+@media screen and (max-width:575px){
+    .page-title-wrap{
+        padding-top:218px;
+    }
+}

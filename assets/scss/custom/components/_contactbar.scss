@@ -1,0 +1,8 @@
+.contact-bar-wrap .contact-title::after{
+    content:"";
+    position: absolute;
+    border-bottom: 3px solid $white;
+    left:0;
+    bottom:-10px;
+    width:30px;
+}
